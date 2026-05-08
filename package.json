@@ -1,0 +1,17 @@
+{
+  "name": "walkmoon",
+  "module": "apps/agent-server/index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run apps/agent-server/index.ts",
+    "android:build": "cd apps/android && ./gradlew assembleDebug",
+    "android:install": "cd apps/android && ./gradlew installDebug"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}

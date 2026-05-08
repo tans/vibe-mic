@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "active": true,
+  "skill": "cancel",
+  "keyword": "stop",
+  "phase": "planning",
+  "activated_at": "2026-05-05T12:52:30.945Z",
+  "updated_at": "2026-05-05T12:52:30.945Z",
+  "source": "keyword-detector",
+  "session_id": "",
+  "thread_id": "019df7ee-358a-7811-8c54-a994a0c00938",
+  "turn_id": "019df825-2feb-70d1-904e-8cae5fd38168",
+  "iteration": 1,
+  "last_turn_at": "2026-05-05T13:57:45.220Z"
+}
